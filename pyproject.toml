@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ontoverify"
+version = "0.1.0"
+description = "Closed-world + SHACL verification for RDF/Turtle — catch ontology terms that don't exist"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Fabio Rovai" }]
+keywords = ["rdf", "turtle", "shacl", "ontology", "validation", "llm", "knowledge-graph"]
+dependencies = ["rdflib>=6.0", "pyshacl>=0.20"]
+
+[project.scripts]
+ontoverify = "ontoverify.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fabio-rovai/ontoverify"
+
+[tool.setuptools]
+packages = ["ontoverify"]
