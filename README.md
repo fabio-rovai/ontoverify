@@ -1,5 +1,9 @@
 # ontoverify
 
+> [!IMPORTANT]
+> **This tool now lives in [open-ontologies](https://github.com/fabio-rovai/open-ontologies) as the native primitive `onto_vocab_check`.**
+> Use the MCP tool `onto_vocab_check`, the CLI `open-ontologies vocab-check <data.ttl>`, or the batch command `vocab_check`. This standalone Python repo is **archived** as the reference implementation; new work happens in open-ontologies.
+
 **Closed-world + SHACL verification for RDF/Turtle — catch ontology terms that don't exist.**
 
 SHACL is open-world. It silently ignores any predicate or class it has no shape for, so a
